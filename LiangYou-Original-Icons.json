@@ -1,6 +1,6 @@
 {
   "name": "良友原创图标库",
-  "description": "小红书：良哥看未来原创｜更新时间：2026-11-28",
+  "description": "小红书：良哥看未来原创｜更新时间：2026-11-29",
   "icons": [
     {
       "name": "良友-流云音乐",
@@ -105,6 +105,10 @@
     {
       "name": "略略略 03",
       "url": "https://raw.githubusercontent.com/MaddestAlistar/LiangYou-IconLibrary/main/icons/liangyou/submission-20261127074933761-6170c5e2.png"
+    },
+    {
+      "name": "略略略动态 01",
+      "url": "https://raw.githubusercontent.com/MaddestAlistar/LiangYou-IconLibrary/main/icons/liangyou/submission-20261129025036201-1ac6b0d1-animated.gif"
     },
     {
       "name": "茉莉-动态 01",
