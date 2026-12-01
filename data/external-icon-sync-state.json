@@ -1870,6 +1870,7 @@
       "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/Emby/GuaiEmby-04.png",
       "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/Emby/GuaiEmby-05.png",
       "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/Emby/GuangyingEmby.png",
+      "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/Emby/GuanlanEmby.png",
       "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/Emby/GuiXianWu-01.png",
       "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/Emby/GuiXianWu-02.png",
       "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/Emby/HGEmby.png",
@@ -2411,8 +2412,8 @@
     ]
   },
   "initialized": true,
-  "checkedAt": "2026-11-30",
-  "lastAdded": 0,
+  "checkedAt": "2026-12-01",
+  "lastAdded": 1,
   "sources": {
     "lige47": "https://raw.githubusercontent.com/lige47/lige_icon/main/lige-emby-icon.json",
     "ligeicon": "https://raw.githubusercontent.com/lige47/lige_icon/main/ligeicon.json",

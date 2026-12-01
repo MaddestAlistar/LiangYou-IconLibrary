@@ -1,6 +1,6 @@
 {
   "name": "良友媒体图标库",
-  "description": "小红书：良哥看未来整理｜更新时间：2026-11-29",
+  "description": "小红书：良哥看未来整理｜更新时间：2026-12-01",
   "icons": [
     {
       "name": "良友-流云音乐",
@@ -9037,6 +9037,10 @@
     {
       "name": "GuangYing",
       "url": "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/Emby/GuangyingEmby.png"
+    },
+    {
+      "name": "GuanLan",
+      "url": "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/Emby/GuanlanEmby.png"
     },
     {
       "name": "Guanying",
