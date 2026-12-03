@@ -1594,6 +1594,7 @@
       "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/06jichang/swift.png",
       "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/06jichang/swy.png",
       "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/06jichang/syn(1).png",
+      "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/06jichang/taffytafeiyun.png",
       "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/06jichang/taishan.png",
       "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/06jichang/taoqitu.png",
       "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/06jichang/teasmoke.png",
@@ -2412,8 +2413,8 @@
     ]
   },
   "initialized": true,
-  "checkedAt": "2026-12-02",
-  "lastAdded": 0,
+  "checkedAt": "2026-12-04",
+  "lastAdded": 1,
   "sources": {
     "lige47": "https://raw.githubusercontent.com/lige47/lige_icon/main/lige-emby-icon.json",
     "ligeicon": "https://raw.githubusercontent.com/lige47/lige_icon/main/ligeicon.json",
