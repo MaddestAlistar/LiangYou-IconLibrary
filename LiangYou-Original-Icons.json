@@ -1,6 +1,6 @@
 {
   "name": "良友原创图标库",
-  "description": "小红书：良哥看未来原创｜更新时间：2026-12-03",
+  "description": "小红书：良哥看未来原创｜更新时间：2026-12-04",
   "icons": [
     {
       "name": "良友-流云音乐",
@@ -289,6 +289,10 @@
     {
       "name": "无限盾牌透明版 01",
       "url": "https://raw.githubusercontent.com/MaddestAlistar/LiangYou-IconLibrary/main/icons/liangyou/infinity-shield-transparent-01.png"
+    },
+    {
+      "name": "星幕",
+      "url": "https://raw.githubusercontent.com/MaddestAlistar/LiangYou-IconLibrary/main/icons/liangyou/submission-20261204110247089-922ecbd2.png"
     },
     {
       "name": "益禾堂",
