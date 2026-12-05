@@ -853,6 +853,7 @@
       "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/03CNSoft/mangguotv(1).png",
       "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/03CNSoft/mangguotv.png",
       "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/03CNSoft/manxiaosihanman.png",
+      "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/03CNSoft/maoyan.png",
       "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/03CNSoft/mcdonalds.png",
       "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/03CNSoft/meituan(1).png",
       "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/03CNSoft/meituan.png",
@@ -908,6 +909,7 @@
       "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/03CNSoft/tangxinvlog.png",
       "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/03CNSoft/taobao(1).png",
       "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/03CNSoft/taobao.png",
+      "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/03CNSoft/taopiaopiao.png",
       "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/03CNSoft/teams.png",
       "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/03CNSoft/tengxunditu.png",
       "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/03CNSoft/tengxunshipin.png",
@@ -2415,7 +2417,7 @@
     ]
   },
   "initialized": true,
-  "checkedAt": "2026-12-05",
+  "checkedAt": "2026-12-06",
   "lastAdded": 2,
   "sources": {
     "lige47": "https://raw.githubusercontent.com/lige47/lige_icon/main/lige-emby-icon.json",
