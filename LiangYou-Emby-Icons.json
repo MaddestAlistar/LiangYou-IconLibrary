@@ -1,6 +1,6 @@
 {
   "name": "良友媒体图标库",
-  "description": "小红书：良哥看未来整理｜更新时间：2026-12-06",
+  "description": "小红书：良哥看未来整理｜更新时间：2026-12-07",
   "icons": [
     {
       "name": "良友-流云音乐",
@@ -17469,6 +17469,10 @@
     {
       "name": "Openlist_1",
       "url": "https://raw.githubusercontent.com/ginibond/ginibond/main/Icons/collection/Openlist_1.png"
+    },
+    {
+      "name": "openminds",
+      "url": "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/04ProxySoft/openminds.png"
     },
     {
       "name": "Opera-35",
