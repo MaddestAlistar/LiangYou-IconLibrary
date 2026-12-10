@@ -2386,6 +2386,8 @@
       "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/Emby/ZZMEmby-05.png",
       "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/Emby/ZZMEmby-06.png",
       "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/Emby/ZhenYing.png",
+      "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/Emby/ZhixiangEmby-01.png",
+      "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/Emby/ZhixiangEmby-02.png",
       "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/Emby/ZhouSanWan-01.png",
       "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/Emby/ZhouSanWan-02.png",
       "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/Emby/ZhouSanWan-03.png",
@@ -2419,8 +2421,8 @@
     ]
   },
   "initialized": true,
-  "checkedAt": "2026-12-09",
-  "lastAdded": 1,
+  "checkedAt": "2026-12-10",
+  "lastAdded": 2,
   "sources": {
     "lige47": "https://raw.githubusercontent.com/lige47/lige_icon/main/lige-emby-icon.json",
     "ligeicon": "https://raw.githubusercontent.com/lige47/lige_icon/main/ligeicon.json",

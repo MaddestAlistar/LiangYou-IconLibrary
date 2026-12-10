@@ -1,6 +1,6 @@
 {
   "name": "良友媒体图标库",
-  "description": "小红书：良哥看未来整理｜更新时间：2026-12-09",
+  "description": "小红书：良哥看未来整理｜更新时间：2026-12-10",
   "icons": [
     {
       "name": "良友-流云音乐",
@@ -28693,6 +28693,14 @@
     {
       "name": "zhipianren2-emby",
       "url": "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/emby/zhipianren2-emby.png"
+    },
+    {
+      "name": "ZhiXiang",
+      "url": "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/Emby/ZhixiangEmby-01.png"
+    },
+    {
+      "name": "ZhiXiang 02",
+      "url": "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/Emby/ZhixiangEmby-02.png"
     },
     {
       "name": "Zhongchou",
