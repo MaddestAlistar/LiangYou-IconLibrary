@@ -1,6 +1,6 @@
 {
   "name": "良友原创图标库",
-  "description": "小红书：良哥看未来原创｜更新时间：2026-12-04",
+  "description": "小红书：良哥看未来原创｜更新时间：2026-12-11",
   "icons": [
     {
       "name": "良友-流云音乐",
@@ -669,6 +669,10 @@
     {
       "name": "panda｜熊猫动态 01",
       "url": "https://raw.githubusercontent.com/MaddestAlistar/LiangYou-IconLibrary/main/icons/liangyou/panda-animated-01.gif"
+    },
+    {
+      "name": "PAUL",
+      "url": "https://raw.githubusercontent.com/MaddestAlistar/LiangYou-IconLibrary/main/icons/liangyou/submission-20261210163209614-568af6cd.png"
     },
     {
       "name": "pomelo｜柚子 01",
