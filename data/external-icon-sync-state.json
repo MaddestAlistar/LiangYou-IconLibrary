@@ -911,6 +911,7 @@
       "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/03CNSoft/tangxinvlog.png",
       "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/03CNSoft/taobao(1).png",
       "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/03CNSoft/taobao.png",
+      "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/03CNSoft/taobaoshangou.png",
       "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/03CNSoft/taopiaopiao.png",
       "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/03CNSoft/teams.png",
       "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/03CNSoft/tengxunditu.png",
@@ -2423,8 +2424,8 @@
     ]
   },
   "initialized": true,
-  "checkedAt": "2026-12-12",
-  "lastAdded": 0,
+  "checkedAt": "2026-12-13",
+  "lastAdded": 1,
   "sources": {
     "lige47": "https://raw.githubusercontent.com/lige47/lige_icon/main/lige-emby-icon.json",
     "ligeicon": "https://raw.githubusercontent.com/lige47/lige_icon/main/ligeicon.json",

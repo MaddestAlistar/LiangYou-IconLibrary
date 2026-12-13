@@ -1,6 +1,6 @@
 {
   "name": "良友媒体图标库",
-  "description": "小红书：良哥看未来整理｜更新时间：2026-12-11",
+  "description": "小红书：良哥看未来整理｜更新时间：2026-12-13",
   "icons": [
     {
       "name": "良友-流云音乐",
@@ -23193,6 +23193,10 @@
     {
       "name": "taobao(1)",
       "url": "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/03CNSoft/taobao(1).png"
+    },
+    {
+      "name": "taobaoshangou",
+      "url": "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/03CNSoft/taobaoshangou.png"
     },
     {
       "name": "taopiaopiao",
