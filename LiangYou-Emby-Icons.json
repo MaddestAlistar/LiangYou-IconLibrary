@@ -1,6 +1,6 @@
 {
   "name": "良友媒体图标库",
-  "description": "小红书：良哥看未来整理｜更新时间：2026-12-13",
+  "description": "小红书：良哥看未来整理｜更新时间：2026-12-14",
   "icons": [
     {
       "name": "良友-流云音乐",
@@ -16803,8 +16803,20 @@
       "url": "https://raw.githubusercontent.com/ftufkc/emby-icon/main/icon/Nomadland-030.png"
     },
     {
+      "name": "NON",
+      "url": "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/Emby/NONEmby.png"
+    },
+    {
+      "name": "NON mini",
+      "url": "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/Emby/NONminiEmby.png"
+    },
+    {
       "name": "Non-Fiction-030",
       "url": "https://raw.githubusercontent.com/ftufkc/emby-icon/main/icon/Non-Fiction-030.png"
+    },
+    {
+      "name": "nonmini-emby",
+      "url": "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/emby/nonmini-emby.png"
     },
     {
       "name": "NookReel XingMu",

@@ -420,6 +420,7 @@
       "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/emby/nm-emby.png",
       "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/emby/nomaba(1)-emby.png",
       "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/emby/nomaba-emby.png",
+      "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/emby/nonmini-emby.png",
       "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/emby/now(1).png",
       "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/emby/now.png",
       "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/emby/nox-emby.png",
@@ -2105,6 +2106,8 @@
       "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/Emby/MskyEmby-02.png",
       "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/Emby/MskyEmby-03.png",
       "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/Emby/MskyEmby-04.png",
+      "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/Emby/NONEmby.png",
+      "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/Emby/NONminiEmby.png",
       "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/Emby/NSFWEmby-01.png",
       "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/Emby/NSFWEmby-02.png",
       "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/Emby/NSFWEmby-03.png",
@@ -2424,8 +2427,8 @@
     ]
   },
   "initialized": true,
-  "checkedAt": "2026-12-13",
-  "lastAdded": 1,
+  "checkedAt": "2026-12-14",
+  "lastAdded": 3,
   "sources": {
     "lige47": "https://raw.githubusercontent.com/lige47/lige_icon/main/lige-emby-icon.json",
     "ligeicon": "https://raw.githubusercontent.com/lige47/lige_icon/main/ligeicon.json",
