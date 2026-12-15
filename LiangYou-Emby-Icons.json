@@ -1,6 +1,6 @@
 {
   "name": "良友媒体图标库",
-  "description": "小红书：良哥看未来整理｜更新时间：2026-12-14",
+  "description": "小红书：良哥看未来整理｜更新时间：2026-12-15",
   "icons": [
     {
       "name": "良友-流云音乐",
@@ -1461,6 +1461,22 @@
     {
       "name": "AppleIntelligence",
       "url": "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/03CNSoft/AppleIntelligence.png"
+    },
+    {
+      "name": "AppleIntelligence(1)",
+      "url": "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/03CNSoft/AppleIntelligence(1).png"
+    },
+    {
+      "name": "AppleIntelligence(3)",
+      "url": "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/03CNSoft/AppleIntelligence(3).png"
+    },
+    {
+      "name": "AppleIntelligence(4)",
+      "url": "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/03CNSoft/AppleIntelligence(4).png"
+    },
+    {
+      "name": "AppleIntelligence(5)",
+      "url": "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/03CNSoft/AppleIntelligence(5).png"
     },
     {
       "name": "ApplePodcasts",
@@ -28567,6 +28583,10 @@
       "url": "https://upicon.iknn.eu.org/guest/Zemkk-2_1775129683803.jpeg"
     },
     {
+      "name": "zeno",
+      "url": "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/04ProxySoft/zeno.png"
+    },
+    {
       "name": "Zeroville-025",
       "url": "https://raw.githubusercontent.com/ftufkc/emby-icon/main/icon/Zeroville-025.png"
     },
@@ -34437,6 +34457,10 @@
     {
       "name": "9527-编织毛衣版",
       "url": "https://raw.githubusercontent.com/MaddestAlistar/LiangYou-IconLibrary/main/icons/liangyou/submission-20261102082331794-4335b683.png"
+    },
+    {
+      "name": "9527vpn",
+      "url": "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/06jichang/9527vpn.png"
     },
     {
       "name": "98k",
