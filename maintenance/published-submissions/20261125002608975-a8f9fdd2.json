@@ -5,5 +5,9 @@
   "publishedUrl": "https://raw.githubusercontent.com/MaddestAlistar/LiangYou-IconLibrary/main/icons/liangyou/yihetang-animated-03.gif",
   "publishedAt": "2026-12-20T19:07:41.937Z",
   "imageSha": "e65f3cb2065c7f5b77259aef3edf607fbdd21447",
-  "publisherVersion": "2026-10-26.rename-v5"
+  "publisherVersion": "2026-10-26.rename-v5",
+  "status": "withdrawn",
+  "withdrawnAt": "2026-12-20T19:15:00Z",
+  "withdrawalReason": "identical_duplicate",
+  "duplicateOfFilename": "icons/liangyou/yihetang-animated-02.gif"
 }
