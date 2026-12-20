@@ -616,6 +616,9 @@
       "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/01Country/Brasil(1).png",
       "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/01Country/Brasil(2).png",
       "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/01Country/Brasil.png",
+      "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/01Country/Canada(1).png",
+      "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/01Country/Canada(2).png",
+      "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/01Country/Canada.png",
       "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/01Country/EuropeanUnion(1).png",
       "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/01Country/EuropeanUnion(2).png",
       "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/01Country/EuropeanUnion.png",
@@ -2434,8 +2437,8 @@
     ]
   },
   "initialized": true,
-  "checkedAt": "2026-12-20",
-  "lastAdded": 1,
+  "checkedAt": "2026-12-21",
+  "lastAdded": 3,
   "sources": {
     "lige47": "https://raw.githubusercontent.com/lige47/lige_icon/main/lige-emby-icon.json",
     "ligeicon": "https://raw.githubusercontent.com/lige47/lige_icon/main/ligeicon.json",
