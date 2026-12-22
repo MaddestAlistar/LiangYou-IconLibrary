@@ -1,6 +1,6 @@
 {
   "name": "良友原创图标库",
-  "description": "小红书：良哥看未来原创｜更新时间：2026-12-21",
+  "description": "小红书：良哥看未来原创｜更新时间：2026-12-22",
   "icons": [
     {
       "name": "良友-流云音乐",
@@ -609,6 +609,10 @@
     {
       "name": "mdl｜麦当劳羊年限定 01",
       "url": "https://raw.githubusercontent.com/MaddestAlistar/LiangYou-IconLibrary/main/icons/liangyou/mdl-01.jpg"
+    },
+    {
+      "name": "Misaya",
+      "url": "https://raw.githubusercontent.com/MaddestAlistar/LiangYou-IconLibrary/main/icons/liangyou/submission-20261222023250975-cb8dc7ff.png"
     },
     {
       "name": "mogu-ultra｜蘑菇Ultra 01",
