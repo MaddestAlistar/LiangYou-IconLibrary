@@ -1,6 +1,6 @@
 {
   "name": "良友媒体图标库",
-  "description": "小红书：良哥看未来整理｜更新时间：2026-12-25",
+  "description": "小红书：良哥看未来整理｜更新时间：2026-12-27",
   "icons": [
     {
       "name": "良友-流云音乐",
@@ -6497,6 +6497,10 @@
     {
       "name": "EmbyHub",
       "url": "https://raw.githubusercontent.com/Softlyx/Fileball/main/FANG/EmbyHub.png"
+    },
+    {
+      "name": "EmbyHub 02",
+      "url": "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/Emby/EmbyHub.png"
     },
     {
       "name": "EmbyHub1",
@@ -13005,6 +13009,10 @@
     {
       "name": "LiminalLite1",
       "url": "https://raw.githubusercontent.com/baiitang/Sakura/main/Fileball/Fang/icon/LiminalLite1.png"
+    },
+    {
+      "name": "LiminalOne LinJing",
+      "url": "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/Emby/LiminalOne.png"
     },
     {
       "name": "LiminalPro",
