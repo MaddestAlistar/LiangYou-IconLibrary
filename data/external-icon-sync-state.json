@@ -653,6 +653,9 @@
       "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/01Country/NorthKorea(1).png",
       "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/01Country/NorthKorea(2).png",
       "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/01Country/NorthKorea.png",
+      "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/01Country/Pakistan(1).png",
+      "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/01Country/Pakistan(2).png",
+      "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/01Country/Pakistan.png",
       "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/01Country/Poland(2).png",
       "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/01Country/Poland(3).png",
       "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/01Country/Poland.png",
@@ -2439,8 +2442,8 @@
     ]
   },
   "initialized": true,
-  "checkedAt": "2026-12-27",
-  "lastAdded": 2,
+  "checkedAt": "2026-12-28",
+  "lastAdded": 3,
   "sources": {
     "lige47": "https://raw.githubusercontent.com/lige47/lige_icon/main/lige-emby-icon.json",
     "ligeicon": "https://raw.githubusercontent.com/lige47/lige_icon/main/ligeicon.json",
