@@ -1,6 +1,6 @@
 {
   "name": "良友原创图标库",
-  "description": "小红书：良哥看未来原创｜更新时间：2026-12-28",
+  "description": "小红书：良哥看未来原创｜更新时间：2026-12-29",
   "icons": [
     {
       "name": "良友-流云音乐",
@@ -389,6 +389,10 @@
     {
       "name": "Alpha-音乐",
       "url": "https://raw.githubusercontent.com/MaddestAlistar/LiangYou-IconLibrary/main/icons/liangyou/submission-batch-9ed707ab-5e2e-4100-876d-181affcbb329.jpg"
+    },
+    {
+      "name": "Alpha有声书",
+      "url": "https://raw.githubusercontent.com/MaddestAlistar/LiangYou-IconLibrary/main/icons/liangyou/submission-20261228163544198-bd2445df.png"
     },
     {
       "name": "baihuajuyuan｜百花剧院 01",
