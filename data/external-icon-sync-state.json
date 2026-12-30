@@ -2301,6 +2301,7 @@
       "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/Emby/TeCar-01.png",
       "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/Emby/TeCar-02.png",
       "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/Emby/TeaBagEmby.png",
+      "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/Emby/TellyMedia.png",
       "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/Emby/Temby.png",
       "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/Emby/Terminus.png",
       "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/Emby/TheLuYuan-01.png",
@@ -2442,8 +2443,8 @@
     ]
   },
   "initialized": true,
-  "checkedAt": "2026-12-30",
-  "lastAdded": 0,
+  "checkedAt": "2026-12-31",
+  "lastAdded": 1,
   "sources": {
     "lige47": "https://raw.githubusercontent.com/lige47/lige_icon/main/lige-emby-icon.json",
     "ligeicon": "https://raw.githubusercontent.com/lige47/lige_icon/main/ligeicon.json",

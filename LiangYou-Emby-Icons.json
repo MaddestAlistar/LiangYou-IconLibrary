@@ -1,6 +1,6 @@
 {
   "name": "良友媒体图标库",
-  "description": "小红书：良哥看未来整理｜更新时间：2026-12-29",
+  "description": "小红书：良哥看未来整理｜更新时间：2026-12-31",
   "icons": [
     {
       "name": "良友-流云音乐",
@@ -23461,6 +23461,10 @@
     {
       "name": "Telegrampremium(1)",
       "url": "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/04ProxySoft/Telegrampremium(1).png"
+    },
+    {
+      "name": "TellyMedia TM",
+      "url": "https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/Emby/TellyMedia.png"
     },
     {
       "name": "Temby 01",
