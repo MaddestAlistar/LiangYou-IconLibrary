@@ -1,6 +1,6 @@
 {
   "name": "良友媒体图标库",
-  "description": "小红书：良哥看未来整理｜更新时间：2026-12-31",
+  "description": "小红书：良哥看未来整理｜更新时间：2027-01-01",
   "icons": [
     {
       "name": "良友-流云音乐",
@@ -505,6 +505,10 @@
     {
       "name": "墨云阁3",
       "url": "https://s3.bmp.ovh/imgs/2025/12/23/c89deb03de9acde0.png"
+    },
+    {
+      "name": "呐喊怪",
+      "url": "https://raw.githubusercontent.com/MaddestAlistar/LiangYou-IconLibrary/main/icons/liangyou/submission-20261231170948261-a15a55f5.png"
     },
     {
       "name": "呐喊怪-透明版",
