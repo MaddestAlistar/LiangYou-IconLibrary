@@ -596,6 +596,7 @@
       "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/emby/zhixiang-emby.png",
       "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/emby/zhongchouraise-emby.png",
       "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/emby/zhongying-raise-emby.png",
+      "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/emby/zhousanwan(1)-emby.png",
       "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/emby/zhousanwan-emby.png",
       "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/emby/zhuying(1)-emby.png",
       "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/emby/zhuying-emby.png",
@@ -2443,7 +2444,7 @@
     ]
   },
   "initialized": true,
-  "checkedAt": "2026-12-31",
+  "checkedAt": "2027-01-01",
   "lastAdded": 1,
   "sources": {
     "lige47": "https://raw.githubusercontent.com/lige47/lige_icon/main/lige-emby-icon.json",
